@@ -1,0 +1,5 @@
+Timestamp,Lane,Vehicle Count,Signal State,Mode,Green Time Duration,Vehicles Passed
+2025-04-06 00:49:26,0,5,Green,Adaptive,8,5
+2025-04-06 00:49:26,1,19,Red,Adaptive,0,19
+2025-04-06 00:49:26,2,15,Red,Adaptive,0,15
+2025-04-06 00:49:26,3,3,Red,Adaptive,0,3
